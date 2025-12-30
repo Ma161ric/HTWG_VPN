@@ -1,0 +1,5 @@
+auth.txt
+vpn_log.txt
+*.ovpn
+.vscode
+.env
