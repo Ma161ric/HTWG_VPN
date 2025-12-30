@@ -3,6 +3,13 @@
 This PowerShell automation script simplifies connecting to the **HTWG Konstanz VPN** using OpenVPN with **MFA (OTP)**.
 It uses Python to generate your one-time password (OTP), combines it with your credentials, and launches the VPN connection, all in a single step.
 
+## Shoutout
+
+Small modifications were made based on the original script by Tanguy Le Moan:
+https://github.com/TanguyLeMo
+
+s/o to him for the initial idea!
+
 ---
 
 ## Disclaimer
