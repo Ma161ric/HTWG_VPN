@@ -5,10 +5,9 @@ It uses Python to generate your one-time password (OTP), combines it with your c
 
 ## Shoutout
 
-Small modifications were made based on the original script by Tanguy Le Moan:
-https://github.com/TanguyLeMo
-
-s/o to him for the initial idea!
+s/o to [Tanguy Le Moan](https://github.com/TanguyLeMo) for the initial idea!
+- pls check out the original script: [https://github.com/TanguyLeMo/HTWG_VPN
+](https://github.com/TanguyLeMo/HTWG_VPN)
 
 ---
 
